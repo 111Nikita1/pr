@@ -1,1 +1,0 @@
-console.log("Сработал order.js");
